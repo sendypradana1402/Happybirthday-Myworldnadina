@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayang! ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffe6e6; /* Warna background pink pastel */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        #start-screen {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        button {
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff1a1a;
+            transform: scale(1.05);
+        }
+
+        #main-content {
+            display: none; /* Disembunyikan sampai tombol diklik */
+            max-width: 600px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            color: #ff4d4d;
+        }
+
+        .photo-container img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 15px;
+            margin: 15px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .message {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Layar Awal -->
+    <div id="start-screen">
+        <h2>Ada kejutan buat kamu... 🎁</h2>
+        <button onclick="bukaKejutan()">Buka Kejutannya ❤️</button>
+    </div>
+
+    <!-- Isi Ucapan -->
+    <div id="main-content">
+        <h1>Selamat Ulang Tahun, Sayang! 🎂</h1>
+        
+        <div class="photo-container">
+            <!-- Ganti nama file foto di bawah ini sesuai dengan fotomu -->
+            <img src="foto1.jpg" alt="Foto Kita">
+        </div>
+
+        <p class="message">
+            Selamat bertambah usia, ya! Terima kasih sudah jadi orang yang selalu sabar dan pengertian. Semoga di umur yang baru ini, semua impianmu bisa tercapai dan kita bisa terus sama-sama.<br><br>
+            I love you more than words can say. ❤️
+        </p>
+
+        <!-- Ganti nama file lagu di bawah ini sesuai dengan lagumu -->
+        <audio id="bg-music" loop>
+            <source src="musik.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script>
+        function bukaKejutan() {
+            // Sembunyikan layar awal
+            document.getElementById('start-screen').style.display = 'none';
+            // Tampilkan isi ucapan
+            document.getElementById('main-content').style.display = 'block';
+            // Putar musik
+            document.getElementById('bg-music').play();
+        }
+    </script>
+
+</body>
+</html>
